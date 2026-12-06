@@ -85,6 +85,7 @@ describe("MpdParsers", () => {
 				rl("file: track1.mp3"),
 				rl("Title: Track 1"),
 				rl("Artist: Artist A"),
+				rl("DiscSubtitle: Bonus tracks"),
 				rl("file: track2.ogg"),
 				rl("Title: Track 2"),
 				rl("Artist: Artist B"),
@@ -97,7 +98,12 @@ describe("MpdParsers", () => {
 			);
 
 			expect(result).toEqual([
-				{ file: "track1.mp3", title: "Track 1", artist: "Artist A" },
+				{
+					file: "track1.mp3",
+					title: "Track 1",
+					artist: "Artist A",
+					discSubtitle: "Bonus tracks",
+				},
 				{ file: "track2.ogg", title: "Track 2", artist: "Artist B" },
 			]);
 		});

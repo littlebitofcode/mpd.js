@@ -70,6 +70,7 @@ export interface MpdTypedObject {
 	grouping?: string;
 	comment?: string;
 	disc?: number | string;
+	discSubtitle?: string;
 	label?: string;
 	musicbrainzArtistid?: string;
 	musicbrainzAlbumid?: string;
